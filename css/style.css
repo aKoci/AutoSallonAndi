@@ -476,10 +476,20 @@ main:has(.makina) > aside p {
 }
 
 .detajet {
-    display: grid;
-    grid-template-columns: 1fr 380px;
+    display: flex;
+    flex-wrap: wrap;
     gap: 35px;
-    align-items: start;
+    align-items: flex-start;
+}
+
+.detajet-majtas {
+    flex: 1 1 500px;
+    min-width: 0;
+}
+
+.detajet-djathtas {
+    flex: 1 1 320px;
+    max-width: 380px;
 }
 
 .galeria {
@@ -541,13 +551,14 @@ main:has(.makina) > aside p {
 }
 
 .pajisjet {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 12px;
     list-style: none;
 }
 
 .pajisjet li {
+    flex: 1 1 190px;
     padding: 11px 14px;
     background-color: var(--karta);
     border: 1px solid var(--vija);
@@ -600,13 +611,14 @@ main:has(.makina) > aside p {
 }
 
 .specifikat {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 20px;
     list-style: none;
 }
 
 .specifikat li {
+    flex: 0 0 calc(50% - 10px);
     display: flex;
     flex-direction: column;
     padding: 16px 0;
@@ -856,10 +868,6 @@ footer a:hover {
 
     .pse-ne article {
         flex: 1 1 40%;
-    }
-
-    .detajet {
-        grid-template-columns: 1fr;
     }
 }
 
