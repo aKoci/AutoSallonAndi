@@ -9,7 +9,7 @@ const makinat = [
         transmisioni: "Automatik",
         lloji: "Sportback",
         pershkrimi: "Audi A3 Sportback me motor dizel dhe transmision automatik, e importuar nga Evropa. Veturë e kontrolluar dhe e gatshme për shitje.",
-        pajisjet: ["Quattro", "Senzorë parkimi", "Gjantë alumini"],
+        pajisjet: ["Quattro", "Senzorë parkimi", "S-Line"],
         fotot: ["images/audi-a3.jpg"]
     },
     {
@@ -22,7 +22,7 @@ const makinat = [
         transmisioni: "Automatik",
         lloji: "Limuzinë",
         pershkrimi: "Mercedes-Benz E 220d me motor dizel dhe transmision automatik, e importuar nga Evropa. Veturë e kontrolluar dhe e gatshme për shitje.",
-        pajisjet: ["Senzorë parkimi", "Gjantë alumini"],
+        pajisjet: ["Senzorë parkimi", "Digital Cockpit"],
         fotot: ["images/mercedes-e220.jpg"]
     },
     {
@@ -35,7 +35,7 @@ const makinat = [
         transmisioni: "Automatik",
         lloji: "Limuzinë",
         pershkrimi: "BMW 320d me motor dizel dhe transmision automatik, e importuar nga Evropa. Veturë e kontrolluar dhe e gatshme për shitje.",
-        pajisjet: ["Senzorë parkimi", "Gjantë alumini"],
+        pajisjet: ["Senzorë parkimi", "Sport"],
         fotot: ["images/bmw-320d.jpg"]
     },
     {
@@ -48,7 +48,7 @@ const makinat = [
         transmisioni: "Manual",
         lloji: "Karavan",
         pershkrimi: "Volkswagen Golf 7 me motor dizel dhe transmision manual, e importuar nga Evropa. Veturë e kontrolluar dhe e gatshme për shitje.",
-        pajisjet: ["Senzorë parkimi", "Gjantë alumini"],
+        pajisjet: ["Senzorë parkimi", "Ekonimok"],
         fotot: ["images/vw-golf-7.jpg"]
     },
     {
@@ -61,7 +61,7 @@ const makinat = [
         transmisioni: "Automatik",
         lloji: "SUV",
         pershkrimi: "Range Rover Evoque me motor dizel dhe transmision automatik, e importuar nga Evropa. Veturë e kontrolluar dhe e gatshme për shitje.",
-        pajisjet: ["Senzorë parkimi", "Gjantë alumini"],
+        pajisjet: ["Senzorë parkimi", "Komod"],
         fotot: ["images/range-rover.jpg"]
     },
     {
@@ -74,7 +74,7 @@ const makinat = [
         transmisioni: "Automatik",
         lloji: "SUV",
         pershkrimi: "Audi Q5 me motor dizel dhe transmision automatik, e importuar nga Evropa. Veturë e kontrolluar dhe e gatshme për shitje.",
-        pajisjet: ["Quattro", "Senzorë parkimi", "Gjantë alumini"],
+        pajisjet: ["Quattro", "Senzorë parkimi", "Sport"],
         fotot: ["images/audi-q5.jpg"]
     }
 ];
